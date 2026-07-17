@@ -1,4 +1,7 @@
 {
-  "textFontFamily": "Fira Code",
-  "cssTheme": "Obuntu"
+  "textFontFamily": "Fira Code,微软雅黑",
+  "cssTheme": "Solarized",
+  "theme": "obsidian",
+  "monospaceFontFamily": "Fira Code",
+  "interfaceFontFamily": "微软雅黑"
 }

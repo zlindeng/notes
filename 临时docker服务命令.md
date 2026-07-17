@@ -28,4 +28,3 @@ docker run -d \
   -v postgres_data:/var/lib/postgresql/data \
   postgres:16
 ```
-
