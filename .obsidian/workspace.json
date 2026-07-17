@@ -1,0 +1,218 @@
+{
+  "main": {
+    "id": "2b1a03a398c86cbd",
+    "type": "split",
+    "children": [
+      {
+        "id": "3640a763b0c2dcc0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1a90fce1222f4b2e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "english note.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "english note"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "31d9c68e5e3604a2",
+    "type": "split",
+    "children": [
+      {
+        "id": "274cd1e26259f4ec",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5282542bc08820d5",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "09184c01d2ed1a8c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "3ad1783d2d5958e6",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "06ec6bf6e3569528",
+    "type": "split",
+    "children": [
+      {
+        "id": "9b26a316cf19c615",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cc89d0d52d35d44a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "英语词汇表.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "英语词汇表 的反向链接列表"
+            }
+          },
+          {
+            "id": "6fdf148767d7fa08",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "英语词汇表.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "英语词汇表 的出链列表"
+            }
+          },
+          {
+            "id": "dd446d1da0c941bd",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "f382c044d3e4a7f7",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "a1728b26fd217d0e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "英语词汇表.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "英语词汇表 的大纲"
+            }
+          },
+          {
+            "id": "41c1e0f317bfcc56",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "nutstore-sync:Start sync": false,
+      "nutstore-sync:Stop sync": false,
+      "nutstore-sync:Open chatbox": false,
+      "obsidian-excalidraw-plugin:新建绘图文件": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "5282542bc08820d5",
+  "lastOpenFiles": [
+    "Excalidraw/go listen and serve.md",
+    "未命名",
+    "Excalidraw/gin.md",
+    "daily/2026-07-09.md",
+    "Excalidraw/Drawing 2026-07-15 16.25.01.excalidraw.md",
+    "english note.md",
+    "Excalidraw",
+    "未命名.base",
+    "未命名.canvas",
+    "daily/2026-07-11.md",
+    "README.md",
+    "about lazygit.md",
+    "英语词汇表.md",
+    "daily/2026-07-08.md"
+  ]
+}
