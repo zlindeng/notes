@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "english note.md",
+                "file": "临时docker服务命令.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "english note"
+              "title": "临时docker服务命令"
             }
           }
         ]
@@ -198,20 +198,21 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "5282542bc08820d5",
+  "active": "1a90fce1222f4b2e",
   "lastOpenFiles": [
+    "english note.md",
+    "临时docker服务命令.md",
+    "about lazygit.md",
+    "README.md",
     "Excalidraw/go listen and serve.md",
     "未命名",
     "Excalidraw/gin.md",
     "daily/2026-07-09.md",
     "Excalidraw/Drawing 2026-07-15 16.25.01.excalidraw.md",
-    "english note.md",
     "Excalidraw",
     "未命名.base",
     "未命名.canvas",
     "daily/2026-07-11.md",
-    "README.md",
-    "about lazygit.md",
     "英语词汇表.md",
     "daily/2026-07-08.md"
   ]
