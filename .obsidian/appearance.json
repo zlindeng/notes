@@ -1,7 +1,9 @@
 {
-  "textFontFamily": "Fira Code,微软雅黑",
-  "cssTheme": "Solarized",
-  "theme": "obsidian",
-  "monospaceFontFamily": "Fira Code",
-  "interfaceFontFamily": "微软雅黑"
+  "textFontFamily": "JetBrains Mono",
+  "cssTheme": "Minimal",
+  "theme": "moonstone",
+  "monospaceFontFamily": "JetBrains Mono",
+  "interfaceFontFamily": "微软雅黑",
+  "baseFontSize": 15,
+  "baseFontSizeAction": true
 }
