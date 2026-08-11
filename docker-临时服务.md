@@ -1,4 +1,12 @@
-### 启动 PostgreSQL
+---
+tags:
+  - dev/docker
+  - dev/tools
+---
+
+# 临时 Docker 服务命令
+
+## 启动 PostgreSQL
 
 pwsh命令：
 
@@ -28,7 +36,7 @@ docker run -d \
   postgres:16
 ```
 
-### 启动 MySQL
+## 启动 MySQL
 
 bash命令：
 

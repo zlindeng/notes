@@ -1,0 +1,10 @@
+name: dev
+icon: null
+color: null
+order: 0
+sort: null
+filters:
+  all:
+  - field: tags
+    op: contains
+    value: dev

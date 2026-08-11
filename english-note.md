@@ -1,3 +1,8 @@
+---
+tags:
+  - learning/english
+---
+
 # 英语学习笔记
 
 ## 发音

@@ -1,6 +1,9 @@
 ---
-type: Note
+tags:
+  - dev/rust
+  - dev/csharp
 ---
+
 # Rust ADT（代数数据类型）思维训练
 
 ## 1. 什么是 ADT？

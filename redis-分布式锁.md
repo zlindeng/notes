@@ -1,6 +1,9 @@
 ---
-type: Note
+tags:
+  - dev/redis
+  - dev/csharp
 ---
+
 # 使用C#实现一次Redis分布式锁续期
 
 ## 为什么要对锁进行续期

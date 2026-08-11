@@ -1,3 +1,9 @@
+---
+tags:
+  - dev/tools
+  - dev/mcp
+---
+
 # MCP Server 配置
 
 ## md-to-wechat
