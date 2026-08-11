@@ -5,7 +5,7 @@ tags:
 ---
 # git command
 
-**分支管理**
+**branch**
 
 ```bash
 # 查看分支
