@@ -3,7 +3,7 @@ tags:
   - dev/git
   - dev/tools
 ---
-# git command
+# git
 
 **branch**
 
