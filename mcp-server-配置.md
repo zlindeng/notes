@@ -1,9 +1,6 @@
----
-type: Note
----
-# mcp server 配置
+# MCP Server 配置
 
-## md
+## md-to-wechat
 
 ```typescript
 "md": {
