@@ -1,5 +1,9 @@
 {
   "promptDelete": false,
   "readableLineLength": false,
-  "showLineNumber": true
+  "showLineNumber": false,
+  "showInlineTitle": false,
+  "foldHeading": true,
+  "foldIndent": true,
+  "vimMode": true
 }

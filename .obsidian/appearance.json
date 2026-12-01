@@ -1,9 +1,14 @@
 {
-  "textFontFamily": "JetBrains Mono",
-  "cssTheme": "Minimal",
-  "theme": "moonstone",
-  "monospaceFontFamily": "JetBrains Mono",
-  "interfaceFontFamily": "微软雅黑",
-  "baseFontSize": 15,
-  "baseFontSizeAction": true
+  "textFontFamily": "Segoe UI",
+  "cssTheme": "Catppuccin",
+  "theme": "obsidian",
+  "monospaceFontFamily": "Maple Mono NF",
+  "interfaceFontFamily": "Segoe UI",
+  "baseFontSize": 13,
+  "baseFontSizeAction": true,
+  "showRibbon": false,
+  "showViewHeader": false,
+  "enabledCssSnippets": [
+    "Maple-Mono"
+  ]
 }
