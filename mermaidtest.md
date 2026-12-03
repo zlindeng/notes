@@ -1,5 +1,5 @@
 ```graph TD
 
-A[start] --> B[]
+A[start] --> B[end]
 
 ```
