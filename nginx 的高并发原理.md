@@ -20,7 +20,7 @@ flowchart TB
 
 - master 只做管理：解析配置、bind 监听端口、把 worker 拉起和回收，自己一个请求也不处理
 - worker 是干活单元，每个进程一个事件循环，进程数一般等于 cpu 核数（cpu 密集的模块可以配少一点，io 型的可以多配）
-- 监听 socket 两种分法：所有 worker 共享同一个（新连接靠 `accept_mutex` 或内核 `EPOLLEXCLUSIVE` 只唤醒一个），或者每个 worker 各自 listen（`SO_REUSEPORT`，内核按四元组哈希分发）
+- 监听 socket（套接字，内核里代表一个监听端口）两种分法：所有 worker 共享同一个（新连接靠 `accept_mutex` 或内核 `EPOLLEXCLUSIVE` 只唤醒一个），或者每个 worker 各自 listen（`SO_REUSEPORT`，内核按四元组哈希分发）
 - worker 之间几乎不共享状态，需要跨进程的数据（缓存、限流计数、upstream 健康状态）放在共享内存里，用锁或原子操作保护
 
 ## 核心思路
@@ -52,7 +52,7 @@ master
 
 | 方式 | 每次等待的开销 | 局限 |
 | --- | --- | --- |
-| select | O(n)，还要把三个 fd 集合拷进拷出，且 fd 数量上限 1024 | fd 多就崩 |
+| select | O(n)（耗时和 fd 数量成正比），还要把 fd（文件描述符）集合拷进拷出，且 fd 数量上限 1024 | fd 多就崩 |
 | poll | O(n)，不再限制 1024，但还是要遍历全部 fd | 连接多了空转 |
 | epoll | O(就绪数)，注册的 fd 存在内核红黑树里，就绪的挂到就绪链表，`epoll_wait` 只拿链表 | 依赖 linux |
 
@@ -67,7 +67,7 @@ master
 - 磁盘 io：读文件要先把数据从磁盘读进页缓存，这一步会阻塞，nginx 用线程池（1.7.11+ 的 `aio threads`）把它挪出 worker 线程；数据已在页缓存时用 `sendfile` 直接零拷贝发出去
 - dns 解析：默认阻塞式 `getaddrinfo` 会卡住 worker，所以 upstream 里推荐 `resolver` 或预先解析到 ip
 
-反例：编译进去的第三方同步模块（或者 lua 里调了阻塞库）会让 worker 卡住，高并发能力立刻降到单连接级别。这也是 nginx 模块大多要求异步回调风格的原因。
+反例：编译进去的第三方同步模块（或者 lua（OpenResty 的脚本扩展）里调了阻塞库）会让 worker 卡住，高并发能力立刻降到单连接级别。这也是 nginx 模块大多要求异步回调风格的原因。
 
 ## 单连接的内存成本
 

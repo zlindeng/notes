@@ -5,7 +5,7 @@ http 每个请求都是独立的，协议本身不记得「上一次是谁」。
 两种方案的差别只有一个——状态存在哪一边：
 
 - session：状态在服务端（内存 / redis / 数据库），客户端只拿一个指针（session id）
-- jwt：状态写在 token 自己身上，客户端带着走，服务端只验签、不存副本
+- jwt（JSON Web Token，把身份信息签名后放进令牌里）：状态写在 token 自己身上，客户端带着走，服务端只验签、不存副本
 
 所以「jwt 是无状态认证」要理解成「服务端不存会话状态」，而不是「服务端什么都不存」——签名密钥还是得存。
 
@@ -22,9 +22,9 @@ Set-Cookie: sid=8f3c...; HttpOnly; Secure; SameSite=Lax; Path=/
 容易漏的几点：
 
 - session id 必须是密码学安全的随机串，至少 128 bit。用递增 id 或用户 id 派生，等于把会话交给攻击者猜
-- `HttpOnly` 挡住 js 读 cookie，`Secure` 只走 https，`SameSite` 挡 csrf（`Lax` 通常够用，`None` 必须配 `Secure`）
-- 过期别只靠存储的 ttl：登录时、写操作时刷新，用滑动过期，活跃用户才不会中途掉线
-- 存储选型：单机内存最简单，但重启全丢、多实例不共享；redis 是主流，ttl 天然做超时，读写都是 o(1)
+- `HttpOnly` 挡住 js 读 cookie，`Secure` 只走 https，`SameSite` 挡 csrf（跨站请求伪造：借用用户已登录的 cookie 冒充他发请求；`Lax` 通常够用，`None` 必须配 `Secure`）
+- 过期别只靠存储的 ttl（过期时间）：登录时、写操作时刷新，用滑动过期，活跃用户才不会中途掉线
+- 存储选型：单机内存最简单，但重启全丢、多实例不共享；redis 是主流，ttl 天然做超时，读写都是 o(1)（常数复杂度，和数据量无关）
 
 ### 多实例怎么共享
 
@@ -56,7 +56,7 @@ if parts.length != 3: reject
 header = json(base64url_decode(parts[0]))
 alg    = header.alg                       // 只能用来查表，不能决定验签方式
 if alg not in {HS256, RS256}: reject      // 服务端白名单，堵死 alg:none 和算法混淆
-key    = keys[header.kid or alg]          // 密钥由服务端选，不是客户端给
+key    = keys[header.kid or alg]          // kid 指定用哪把密钥（密钥轮换时新旧共存）
 
 expect = sign(alg, key, parts[0] + "." + parts[1])
 if not constant_time_equal(expect, parts[2]): reject
@@ -75,16 +75,16 @@ return claims.sub                          // 后续用它当用户 id
 | --- | --- | --- |
 | 状态位置 | 服务端存储（内存 / redis） | token 自身，服务端不存 |
 | 横向扩展 | 要共享存储或粘性会话 | 加机器就行，实例之间无需通信 |
-| 跨域与多端 | cookie 受同源策略约束，跨域要 cors + `credentials` + `SameSite=None`，app、小程序没有 cookie 概念 | 放 `Authorization: Bearer` 头里，任何端都能带 |
+| 跨域与多端 | cookie 受同源策略约束，跨域要 cors（浏览器的跨域请求规则）+ `credentials` + `SameSite=None`，app、小程序没有 cookie 概念 | 放 `Authorization: Bearer` 头里，任何端都能带 |
 | 注销 / 踢人 / 改权限 | 删或改存储，下一请求立即生效 | 签发后无法撤回，只能等过期 |
-| 每请求开销 | 一次存储查询（redis rtt） | 一次签名校验（对称签名几十微秒，rsa 验签百微秒级），高并发下 cpu 才是瓶颈 |
+| 每请求开销 | 一次存储查询（redis rtt：一次网络往返的耗时） | 一次签名校验（对称签名几十微秒，rsa 验签百微秒级），高并发下 cpu 才是瓶颈 |
 | token 体积 | 几十字节随机串 | 几百字节到几 k，claims 越多越大，每请求都带 |
 | 服务端能否统计在线 | 能，存储里就是全部活跃会话 | 不能，除非额外记一笔，那就又变成有状态了 |
 | 故障影响面 | 存储挂了全站 401 | 密钥泄露等于可伪造任意身份，且无法收回 |
 
 ## jwt 的坑
 
-- 签发后无法撤销：标准做法是短有效期 access token（5-15 分钟）+ refresh token。refresh 是 opaque 的、存在服务端、可撤销，撤销能力就集中在那 5% 的刷新请求上
+- 签发后无法撤销：标准做法是短有效期 access token（5-15 分钟）+ refresh token。refresh 是 opaque（不透明令牌，内容解不开，只能拿去服务端换信息）的、存在服务端、可撤销，撤销能力就集中在那 5% 的刷新请求上
 - 黑名单：把要作废的 token（或 jti）存到它的 `exp` 为止，等于把有状态又拉回来，只适合「封禁少数用户」，不适合常规注销
 - 版本号：用户表存一个 `token_version`，签进 payload；改密码、踢人时 +1。问题是每个请求都得查一次用户版本（通常带缓存），效果和 session 差不多，只是把 redis 换成了用户表
 - 别把敏感信息放 payload：手机号、身份证、内部标识、完整权限列表都不行。只放最小必要（用户 id、租户、粗粒度角色）
@@ -99,7 +99,7 @@ return claims.sub                          // 后续用它当用户 id
 
 - 验签只在网关做一次，下游不再重复验。否则 n 个服务每个请求都验一遍，cpu 白烧，密钥还散落各处
 - 验完把身份放进转发 header，比如 `X-User-Id`、`X-Tenant-Id`，下游直接读，不用再碰 token
-- 关键一步：**下游必须只信任来自网关的请求**。网关和下游之间走内网 / mtls，或者网关额外加一个内部签名头（`X-Internal-Sig`），下游校验它。如果下游端口能被客户端直连，`X-User-Id` 就是个可伪造的身份头，整套认证形同虚设
+- 关键一步：**下游必须只信任来自网关的请求**。网关和下游之间走内网 / mtls（双向 tls，两端都要出示证书），或者网关额外加一个内部签名头（`X-Internal-Sig`），下游校验它。如果下游端口能被客户端直连，`X-User-Id` 就是个可伪造的身份头，整套认证形同虚设
 - 白名单路径：登录、注册、健康检查、静态资源不验签，按路径前缀放行；这些路径对应的下游接口绝不能读 `X-User-Id`
 - 验签失败统一返回 401，不区分「过期」和「签名错」，少泄漏信息
 - 踢人生效：网关只验签是不知道用户已被封的，要即时生效就得在网关查一次黑名单或版本号（redis）——很多团队最后接受了这个代价
