@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ai harness.md",
+                "file": "关于微服务网关.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ai harness"
+              "title": "关于微服务网关"
             }
           }
         ]
@@ -80,8 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "06ec6bf6e3569528",
@@ -127,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "ai harness.md",
+                "file": "关于微服务网关.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -160,7 +159,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "ai harness.md",
+                "file": "关于微服务网关.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -174,7 +173,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "ai harness.md",
+                "file": "关于微服务网关.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -208,9 +207,9 @@
   },
   "active": "b8954af88b3f5cef",
   "lastOpenFiles": [
+    "ai harness.md",
     "git revert 应该怎么勇.md",
     "jwt vs session.md",
-    "ai harness.md",
     "固定窗口限流.md",
     "mermaidtest.md",
     "rust 的并发.md",
