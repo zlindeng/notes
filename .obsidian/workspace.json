@@ -11,14 +11,10 @@
             "id": "40bcad78e7ff60c6",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "AGENT.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "AGENT"
+              "title": "新标签页"
             }
           }
         ]
@@ -146,7 +142,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       },
       {
         "id": "a5b9c057659f2475",
@@ -159,7 +155,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "AGENT.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -173,7 +168,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "AGENT.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -205,34 +199,34 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41c1e0f317bfcc56",
+  "active": "a1728b26fd217d0e",
   "lastOpenFiles": [
-    "关于微服务网关.md",
-    "令牌桶 vs 漏桶.md",
+    "README.md",
     "蓝绿 vs 金丝雀.md",
-    "jwt vs session.md",
     "灰度发布方案.md",
-    "rust 的并发.md",
-    "rust 的 option 类型的 map 方法.md",
-    "rust 的 drop trait.md",
-    "mermaidtest.md",
-    "git revert 应该怎么勇.md",
-    "令牌桶限流.md",
-    "AGENT.md",
-    "CLAUDE.md.md",
     "漏桶限流.md",
-    "固定窗口限流.md",
     "滑动窗口限流.md",
+    "固定窗口限流.md",
+    "关于微服务网关.md",
+    "令牌桶限流.md",
+    "令牌桶 vs 漏桶.md",
+    "rust 的并发.md",
     "rust 的 trait 对象.md",
+    "rust 的 option 类型的 map 方法.md",
+    "rust 的 iter、into_iter.md",
+    "rust 的 drop trait.md",
+    "nginx 的高并发原理.md",
+    "mermaidtest.md",
+    "jwt vs session.md",
+    "gorm 的 查询写法.md",
+    "git 如何撤回最近一次合并.md",
+    "git revert 应该怎么勇.md",
     "claude harness 是什么.md",
     "claude code 的配置文件可以配置什么.md",
-    "git 如何撤回最近一次合并.md",
+    "CLAUDE.md",
+    "AGENT.md",
+    "CLAUDE.md.md",
     "关于网关.md",
-    "cam/cad是什么.md",
-    "任务记录-回退历史提交中的部分文件.md",
-    "rust 的 iter、into_iter.md",
-    "gorm 的 查询写法.md",
-    "untitled-note-1796013562.md",
     "未命名",
     "Excalidraw",
     "未命名.base",
