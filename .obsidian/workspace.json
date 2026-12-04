@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AGENT.md",
+                "file": "设计模式.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "AGENT"
+              "title": "设计模式"
             }
           }
         ]
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "AGENT.md",
+                "file": "设计模式.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -159,7 +159,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "AGENT.md",
+                "file": "设计模式.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -173,7 +173,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "AGENT.md",
+                "file": "设计模式.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -207,9 +207,11 @@
   },
   "active": "f3cc91e79d979213",
   "lastOpenFiles": [
+    "红黑树.md",
+    "设计模式.md",
+    "AGENT.md",
     "固定窗口限流.md",
     "epoll 的工作原理.md",
-    "红黑树.md",
     "完全二叉树.md",
     "avl 树.md",
     "滑动窗口限流.md",
@@ -221,7 +223,6 @@
     "mermaidtest.md",
     "rust 的并发.md",
     "未命名.md",
-    "AGENT.md",
     "README.md",
     "蓝绿 vs 金丝雀.md",
     "灰度发布方案.md",
@@ -232,7 +233,6 @@
     "rust 的 option 类型的 map 方法.md",
     "rust 的 iter、into_iter.md",
     "rust 的 drop trait.md",
-    "gorm 的 查询写法.md",
     "未命名",
     "Excalidraw",
     "未命名.base",
