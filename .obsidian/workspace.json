@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "设计模式.md",
+                "file": "epoll 的工作原理.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "设计模式"
+              "title": "epoll 的工作原理"
             }
           }
         ]
@@ -89,7 +89,7 @@
       {
         "id": "9b26a316cf19c615",
         "type": "tabs",
-        "dimension": 74.8046875,
+        "dimension": 67.15116279069767,
         "children": [
           {
             "id": "dd446d1da0c941bd",
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "设计模式.md",
+                "file": "epoll 的工作原理.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -151,7 +151,7 @@
       {
         "id": "a5b9c057659f2475",
         "type": "tabs",
-        "dimension": 25.1953125,
+        "dimension": 32.848837209302324,
         "children": [
           {
             "id": "6fdf148767d7fa08",
@@ -159,7 +159,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "设计模式.md",
+                "file": "epoll 的工作原理.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -173,7 +173,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "设计模式.md",
+                "file": "epoll 的工作原理.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -208,6 +208,7 @@
   "active": "f3cc91e79d979213",
   "lastOpenFiles": [
     "红黑树.md",
+    "关于微服务网关.md",
     "设计模式.md",
     "AGENT.md",
     "固定窗口限流.md",
@@ -216,7 +217,6 @@
     "avl 树.md",
     "滑动窗口限流.md",
     "nginx 的高并发原理.md",
-    "关于微服务网关.md",
     "ai harness.md",
     "git revert 应该怎么勇.md",
     "jwt vs session.md",
