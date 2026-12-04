@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "关于微服务网关.md",
+                "file": "nginx 的高并发原理.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "关于微服务网关"
+              "title": "nginx 的高并发原理"
             }
           }
         ]
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "关于微服务网关.md",
+                "file": "nginx 的高并发原理.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -159,7 +159,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "关于微服务网关.md",
+                "file": "nginx 的高并发原理.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -173,7 +173,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "关于微服务网关.md",
+                "file": "nginx 的高并发原理.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -207,6 +207,7 @@
   },
   "active": "b8954af88b3f5cef",
   "lastOpenFiles": [
+    "关于微服务网关.md",
     "ai harness.md",
     "git revert 应该怎么勇.md",
     "jwt vs session.md",
@@ -220,7 +221,6 @@
     "灰度发布方案.md",
     "漏桶限流.md",
     "滑动窗口限流.md",
-    "关于微服务网关.md",
     "令牌桶限流.md",
     "令牌桶 vs 漏桶.md",
     "rust 的 trait 对象.md",
