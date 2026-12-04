@@ -1,1 +1,12 @@
-/.obsidian/workspacce.json
+# Obsidian 本地状态（每人不同，不入库）
+/.obsidian/workspace.json
+/.obsidian/workspace-mobile.json
+/.obsidian/cache
+/.trash/
+
+# WorkBuddy 工作区数据
+/.workbuddy/
+
+# 系统文件
+.DS_Store
+Thumbs.db

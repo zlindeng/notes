@@ -1,0 +1,200 @@
+/* =============================================================
+   字体组合 / 字号 / 行距 / 排版美化
+   适用 Obsidian 1.15+，配合 Catppuccin 主题（亮色、暗色均适配）
+   开关位置：设置 → 外观 → CSS 代码片段 → Maple-Mono
+   正文：Segoe UI + 思源黑体 Noto Sans SC   代码：Maple Mono NF
+   ============================================================= */
+
+/* ---------- 1. 字体 ---------- */
+/* 中英混排：西文比例字体在前、中文比例字体在后。西文字体不含汉字，
+   浏览器会自动为汉字 fallback 到后面的中文字体，两者各用最合适的字形；
+   等宽字体只留给代码，不排正文与界面（等宽中文偏粗，不适合长文） */
+body {
+  --font-text: "Segoe UI", "Noto Sans SC", "Microsoft YaHei UI", "Microsoft YaHei", sans-serif !important;
+  --font-interface: "Segoe UI", "Noto Sans SC", "Microsoft YaHei UI", "Microsoft YaHei", sans-serif !important;
+  --font-monospace: "Maple Mono NF", "Maple Mono NF CN", "Microsoft YaHei UI", monospace !important;
+
+  /* 主题字体栈兜底 */
+  --font-text-theme: "Segoe UI", "Noto Sans SC", "Microsoft YaHei UI", sans-serif;
+  --font-interface-theme: "Segoe UI", "Noto Sans SC", "Microsoft YaHei UI", sans-serif;
+}
+
+/* ---------- 1.1 字号（1920×1080 适配 · 第二档） ---------- */
+/* 正文字号不在这里锁死，仍由 设置 → 外观 → Font size 控制（当前 13px）；
+   只收紧主题里写死的界面字号，避免按钮、弹窗标题比正文还大 */
+body {
+  --font-ui-medium: 14px;   /* 按钮、弹窗标题：主题默认 16px */
+  --font-ui-large: 17px;    /* 大标题：主题默认 20px */
+  --font-ui-small: 12.5px;  /* 侧边栏、标签页：主题默认 13px */
+  /* --font-ui-smaller: 12px 保持不变，状态栏再小就看不清了 */
+}
+
+/* ---------- 2. 行间距 1.5 ---------- */
+body {
+  --line-height-normal: 1.5;
+  --line-height: 1.5;
+}
+
+/* 编辑器：实时预览 / 源码模式 */
+.markdown-source-view.mod-cm6 .cm-line,
+.cm-editor .cm-line {
+  line-height: 1.5 !important;
+}
+
+/* 阅读视图 */
+.markdown-preview-view,
+.markdown-rendered,
+.markdown-rendered p,
+.markdown-rendered li,
+.markdown-rendered td,
+.markdown-rendered th,
+.markdown-rendered blockquote {
+  line-height: 1.5;
+}
+
+/* ---------- 3. 正文排版 ---------- */
+.markdown-rendered p {
+  margin-block: 0.6em;
+}
+
+.markdown-rendered h1,
+.markdown-rendered h2,
+.markdown-rendered h3,
+.markdown-rendered h4,
+.markdown-rendered h5,
+.markdown-rendered h6,
+.HyperMD-header {
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.markdown-rendered h1,
+.markdown-rendered h2 {
+  margin-top: 1.2em;
+  margin-bottom: 0.5em;
+}
+
+.markdown-rendered h1 {
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+/* 行内代码：字号略放大，避免正文缩小后小字发糊 */
+.markdown-rendered code,
+.cm-inline-code {
+  font-family: var(--font-monospace);
+  font-size: 0.95em;
+  padding: 0.12em 0.4em;
+  border-radius: 5px;
+  border: 1px solid var(--background-modifier-border);
+}
+
+/* 代码块 */
+.markdown-rendered pre {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 10px;
+  padding: 0.9em 1em;
+  line-height: 1.5;
+}
+
+/* 正文 13px 时代码块与正文同大，避免小字发糊 */
+.markdown-rendered pre code,
+.markdown-rendered pre code.cm-inline-code {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  font-size: 1em;
+}
+
+/* 引用块 */
+.markdown-rendered blockquote {
+  border-left: 3px solid var(--interactive-accent);
+  background: var(--background-secondary);
+  border-radius: 0 8px 8px 0;
+  padding: 0.4em 1em;
+}
+
+/* 链接：默认干净，悬停才出现下划线 */
+.markdown-rendered a.internal-link,
+.markdown-rendered a.external-link {
+  text-decoration: none;
+}
+
+.markdown-rendered a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* 表格 */
+.markdown-rendered table {
+  border-collapse: collapse;
+}
+
+.markdown-rendered th,
+.markdown-rendered td {
+  padding: 0.45em 0.8em;
+}
+
+.markdown-rendered th {
+  font-weight: 500;
+  background: var(--background-secondary);
+}
+
+/* 分隔线 */
+.markdown-rendered hr {
+  border: none;
+  border-top: 1px solid var(--background-modifier-border);
+  margin: 1.6em 0;
+}
+
+/* 标签胶囊 */
+a.tag {
+  border-radius: 999px;
+  padding: 0.1em 0.55em;
+  font-size: 0.9em;
+}
+
+/* ---------- 4. 界面细节 ---------- */
+/* 侧边栏、标签页行距与悬停反馈 */
+.nav-item,
+.nav-file-title,
+.nav-folder-title,
+.workspace-tab-header {
+  line-height: 1.5;
+}
+
+.nav-file-title:hover,
+.nav-folder-title:hover {
+  background: var(--background-modifier-hover);
+  border-radius: 6px;
+}
+
+.status-bar {
+  font-family: var(--font-interface);
+  letter-spacing: 0.01em;
+}
+
+/* 等宽字体下把光标做得更清晰一点 */
+.cm-cursor,
+.cm-dropCursor {
+  border-left-width: 2px;
+}
+
+/* 更克制的滚动条 */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--background-modifier-border);
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-faint);
+}
