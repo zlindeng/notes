@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "关于微服务网关.md",
+                "file": "AGENT.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "关于微服务网关"
+              "title": "AGENT"
             }
           }
         ]
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "关于微服务网关.md",
+                "file": "AGENT.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -159,7 +159,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "关于微服务网关.md",
+                "file": "AGENT.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -173,7 +173,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "关于微服务网关.md",
+                "file": "AGENT.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -205,8 +205,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "5282542bc08820d5",
+  "active": "40bcad78e7ff60c6",
   "lastOpenFiles": [
+    "关于微服务网关.md",
     "令牌桶 vs 漏桶.md",
     "蓝绿 vs 金丝雀.md",
     "jwt vs session.md",
@@ -217,7 +218,6 @@
     "mermaidtest.md",
     "git revert 应该怎么勇.md",
     "令牌桶限流.md",
-    "关于微服务网关.md",
     "AGENT.md",
     "CLAUDE.md.md",
     "漏桶限流.md",
