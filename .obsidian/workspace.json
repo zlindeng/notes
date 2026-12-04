@@ -190,7 +190,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 474
+    "width": 474,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -207,6 +208,8 @@
   },
   "active": "b8954af88b3f5cef",
   "lastOpenFiles": [
+    "epoll 的工作原理.md",
+    "nginx 的高并发原理.md",
     "关于微服务网关.md",
     "ai harness.md",
     "git revert 应该怎么勇.md",
@@ -227,12 +230,10 @@
     "rust 的 option 类型的 map 方法.md",
     "rust 的 iter、into_iter.md",
     "rust 的 drop trait.md",
-    "nginx 的高并发原理.md",
     "gorm 的 查询写法.md",
     "git 如何撤回最近一次合并.md",
     "claude code 的配置文件可以配置什么.md",
     "CLAUDE.md",
-    "CLAUDE.md.md",
     "未命名",
     "Excalidraw",
     "未命名.base",

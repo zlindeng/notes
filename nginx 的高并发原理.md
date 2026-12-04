@@ -1,3 +1,28 @@
+## 架构总览
+
+```mermaid
+flowchart TB
+    subgraph M["master 进程：不处理请求"]
+        M1["解析配置、拉起与回收 worker"]
+        M2["共享内存：缓存、限流计数、upstream 状态"]
+    end
+    subgraph W["worker 进程 × n（n ≈ cpu 核数）"]
+        W1["事件循环 epoll"]
+        W2["连接池、缓冲区、模块链"]
+    end
+    CL["客户端"] --> LS["监听 socket"]
+    LS --> W1
+    W1 -.-> W2
+    M1 -. 信号与配置 .-> W
+    M2 -. mmap 共享 .-> W
+    W1 --> UP["上游：后端服务集群"]
+```
+
+- master 只做管理：解析配置、bind 监听端口、把 worker 拉起和回收，自己一个请求也不处理
+- worker 是干活单元，每个进程一个事件循环，进程数一般等于 cpu 核数（cpu 密集的模块可以配少一点，io 型的可以多配）
+- 监听 socket 两种分法：所有 worker 共享同一个（新连接靠 `accept_mutex` 或内核 `EPOLLEXCLUSIVE` 只唤醒一个），或者每个 worker 各自 listen（`SO_REUSEPORT`，内核按四元组哈希分发）
+- worker 之间几乎不共享状态，需要跨进程的数据（缓存、限流计数、upstream 健康状态）放在共享内存里，用锁或原子操作保护
+
 ## 核心思路
 
 瓶颈不在「cpu 不够快」，而在「每个连接都占用一份进程/线程资源」。nginx 的做法是把连接状态从进程里抽出来，塞进一个事件循环，于是一个 worker 能用很少的内存盯住上万个连接。
@@ -5,7 +30,7 @@
 三个前提缺一不可：
 
 - socket 是非阻塞的：读不到数据就立刻返回，而不是等在那里
-- 事件循环能知道哪个 socket 可读了：这就是 epoll 的作用
+- 事件循环能知道哪个 socket 可读了：这就是 epoll 的作用（原理和内核结构见 [[epoll 的工作原理]]）
 - 每连接的数据结构足够小：否则连接数上去后内存先爆
 
 ## master / worker 进程模型
