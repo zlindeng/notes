@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "55b12ecf1e6de86c",
+        "id": "4687249ff68dad83",
         "type": "tabs",
         "children": [
           {
-            "id": "40bcad78e7ff60c6",
+            "id": "b8954af88b3f5cef",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "ai harness.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "ai harness"
             }
           }
         ]
@@ -76,7 +80,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "06ec6bf6e3569528",
@@ -122,7 +127,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "AGENT.md",
+                "file": "ai harness.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -155,6 +160,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "ai harness.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -168,6 +174,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "ai harness.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -199,34 +206,34 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a1728b26fd217d0e",
+  "active": "b8954af88b3f5cef",
   "lastOpenFiles": [
+    "git revert 应该怎么勇.md",
+    "jwt vs session.md",
+    "ai harness.md",
+    "固定窗口限流.md",
+    "mermaidtest.md",
+    "rust 的并发.md",
+    "未命名.md",
+    "AGENT.md",
     "README.md",
     "蓝绿 vs 金丝雀.md",
     "灰度发布方案.md",
     "漏桶限流.md",
     "滑动窗口限流.md",
-    "固定窗口限流.md",
     "关于微服务网关.md",
     "令牌桶限流.md",
     "令牌桶 vs 漏桶.md",
-    "rust 的并发.md",
     "rust 的 trait 对象.md",
     "rust 的 option 类型的 map 方法.md",
     "rust 的 iter、into_iter.md",
     "rust 的 drop trait.md",
     "nginx 的高并发原理.md",
-    "mermaidtest.md",
-    "jwt vs session.md",
     "gorm 的 查询写法.md",
     "git 如何撤回最近一次合并.md",
-    "git revert 应该怎么勇.md",
-    "claude harness 是什么.md",
     "claude code 的配置文件可以配置什么.md",
     "CLAUDE.md",
-    "AGENT.md",
     "CLAUDE.md.md",
-    "关于网关.md",
     "未命名",
     "Excalidraw",
     "未命名.base",
