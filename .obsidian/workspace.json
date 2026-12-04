@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "nginx 的高并发原理.md",
+                "file": "epoll 的工作原理.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "nginx 的高并发原理"
+              "title": "epoll 的工作原理"
             }
           }
         ]
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "nginx 的高并发原理.md",
+                "file": "epoll 的工作原理.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -159,7 +159,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "nginx 的高并发原理.md",
+                "file": "epoll 的工作原理.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -173,7 +173,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "nginx 的高并发原理.md",
+                "file": "epoll 的工作原理.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -208,8 +208,8 @@
   },
   "active": "b8954af88b3f5cef",
   "lastOpenFiles": [
-    "epoll 的工作原理.md",
     "nginx 的高并发原理.md",
+    "epoll 的工作原理.md",
     "关于微服务网关.md",
     "ai harness.md",
     "git revert 应该怎么勇.md",
