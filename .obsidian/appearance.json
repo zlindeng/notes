@@ -1,13 +1,13 @@
 {
   "textFontFamily": "Segoe UI",
   "cssTheme": "Primary",
-  "theme": "obsidian",
+  "theme": "system",
   "monospaceFontFamily": "Maple Mono NF",
   "interfaceFontFamily": "Segoe UI",
   "baseFontSize": 13,
   "baseFontSizeAction": true,
-  "showRibbon": false,
-  "showViewHeader": false,
+  "showRibbon": true,
+  "showViewHeader": true,
   "enabledCssSnippets": [
     "Maple-Mono"
   ]

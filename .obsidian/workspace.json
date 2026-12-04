@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "epoll 的工作原理.md",
+                "file": "红黑树.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "epoll 的工作原理"
+              "title": "红黑树"
             }
           }
         ]
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "epoll 的工作原理.md",
+                "file": "红黑树.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -159,7 +159,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "epoll 的工作原理.md",
+                "file": "红黑树.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -173,7 +173,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "epoll 的工作原理.md",
+                "file": "红黑树.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -208,8 +208,10 @@
   },
   "active": "b8954af88b3f5cef",
   "lastOpenFiles": [
-    "nginx 的高并发原理.md",
+    "滑动窗口限流.md",
+    "红黑树.md",
     "epoll 的工作原理.md",
+    "nginx 的高并发原理.md",
     "关于微服务网关.md",
     "ai harness.md",
     "git revert 应该怎么勇.md",
@@ -223,7 +225,6 @@
     "蓝绿 vs 金丝雀.md",
     "灰度发布方案.md",
     "漏桶限流.md",
-    "滑动窗口限流.md",
     "令牌桶限流.md",
     "令牌桶 vs 漏桶.md",
     "rust 的 trait 对象.md",
@@ -233,7 +234,6 @@
     "gorm 的 查询写法.md",
     "git 如何撤回最近一次合并.md",
     "claude code 的配置文件可以配置什么.md",
-    "CLAUDE.md",
     "未命名",
     "Excalidraw",
     "未命名.base",
